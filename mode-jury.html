@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0b0b">
+<title>Mode jury — Randy Boulingui</title>
+<style>
+:root{--bg:#0b0b0b;--panel:#121212;--line:#292929;--ink:#f2f0ee;--muted:#aaa29e;--accent:#efb5a3;--soft:#2a1d18}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#241713 0,transparent 38%),var(--bg);color:var(--ink);font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
+button,a{font:inherit}a{color:inherit}.shell{max-width:1120px;margin:auto;padding:26px 24px 110px}.top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:34px}.brand{font-size:12px;letter-spacing:.15em;font-weight:800}.brand span{color:var(--accent)}.back{color:var(--muted);text-decoration:none;font-size:13px}.back:hover{color:var(--ink)}
+.progress{height:3px;background:#252525;border-radius:9px;overflow:hidden;margin-bottom:28px}.progress i{display:block;height:100%;width:14.285%;background:var(--accent);transition:width .25s}
+.meta{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:18px}.slide{display:none;animation:in .25s ease}.slide.active{display:block}@keyframes in{from{opacity:.3;transform:translateY(8px)}to{opacity:1;transform:none}}
+.kicker{color:var(--accent);font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;margin-bottom:12px}h1{font-size:clamp(38px,7vw,76px);line-height:1.02;letter-spacing:-.055em;margin:0 0 18px;max-width:850px}h2{font-size:clamp(30px,5vw,54px);line-height:1.08;letter-spacing:-.04em;margin:0 0 14px}h3{font-size:18px;margin:0 0 8px}.accent{color:var(--accent)}.lead{font-size:clamp(17px,2vw,21px);color:#d0c9c5;max-width:760px}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:28px}.grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}.card{background:linear-gradient(145deg,#151515,#101010);border:1px solid var(--line);border-radius:18px;padding:22px;min-width:0}.card p{color:var(--muted);margin:0}.num{display:inline-flex;color:var(--accent);background:var(--soft);border:1px solid #4b332b;border-radius:8px;padding:4px 9px;font-size:12px;font-weight:800;margin-bottom:14px}.pill{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:5px 10px;color:#c8bfba;font-size:12px;margin:5px 5px 0 0}.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:28px}.year{color:var(--accent);font-size:12px;font-weight:800}.timeline .card{padding:18px}.situation{display:grid;grid-template-columns:52px 1fr;gap:14px;padding:18px 0;border-top:1px solid var(--line)}.situation:first-of-type{border-top:0}.situation b{color:var(--accent);font-size:13px}.situation p{margin:4px 0 0;color:var(--muted);font-size:14px}.callout{margin-top:20px;padding:16px 18px;border-left:3px solid var(--accent);background:var(--soft);border-radius:0 12px 12px 0;color:#e7d9d3}.quote{font-size:clamp(18px,2.3vw,24px);line-height:1.55;max-width:900px;color:#e4ddda}.controls{position:fixed;bottom:0;left:0;right:0;background:rgba(11,11,11,.92);backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:14px 22px;display:flex;justify-content:center;align-items:center;gap:12px;z-index:5}.controls button{border:1px solid var(--line);background:#171717;color:var(--ink);border-radius:99px;padding:11px 18px;cursor:pointer}.controls button.primary{background:var(--accent);color:#17100e;border-color:var(--accent);font-weight:800}.controls button:disabled{opacity:.35;cursor:not-allowed}.count{color:var(--muted);font-size:13px;min-width:54px;text-align:center}.hint{font-size:11px;color:#817873;text-align:center;margin-top:26px}.note{font-size:13px;color:#c9bdb7;margin-top:12px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.actions a{border:1px solid var(--line);border-radius:99px;padding:10px 15px;text-decoration:none;font-size:13px}.actions a:hover{border-color:var(--accent)}
+@media(max-width:700px){.shell{padding:18px 17px 100px}.grid,.grid.three{grid-template-columns:1fr}.timeline{grid-template-columns:1fr 1fr}.top{margin-bottom:24px}.card{padding:18px}.controls{gap:8px}.controls button{padding:10px 14px}}
+@media print{.controls,.top .back,.progress,.hint{display:none!important}.slide{display:block!important;page-break-after:always}.shell{padding:0}.card{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header class="top"><div class="brand">RB <span> / MODE JURY</span></div><a class="back" href="./index.html">← Retour au portfolio</a></header>
+<div class="progress" aria-label="Progression"><i id="bar"></i></div>
+<div class="meta"><span id="sectionLabel">01 · Introduction</span><span>Portfolio BTS SIO · SISR</span></div>
+<main>
+<section class="slide active">
+<div class="kicker">01 · Introduction</div><h1>Bonjour, je suis <span class="accent">Randy Boulingui.</span></h1>
+<p class="lead">Étudiant en deuxième année de BTS SIO, option SISR, à l’Institut F2I.</p>
+<p class="quote" style="margin-top:26px">« J’ai construit ce portfolio pour présenter mon parcours, les expériences qui m’ont fait progresser et les compétences que j’ai développées en systèmes, réseaux et cybersécurité. »</p>
+<div class="grid three"><div class="card"><span class="num">FORMATION</span><h3>BTS SIO</h3><p>Option SISR · 2025–2026</p></div><div class="card"><span class="num">ORIENTATION</span><h3>Systèmes & réseaux</h3><p>Administration et exploitation</p></div><div class="card"><span class="num">OBJECTIF</span><h3>Progresser</h3><p>Infrastructures et sécurité</p></div></div>
+<p class="hint">À dire : présente-toi simplement, sans lire les éléments affichés.</p>
+</section>
+<section class="slide">
+<div class="kicker">02 · Parcours</div><h2>Un parcours construit <span class="accent">par étapes.</span></h2><p class="lead">Une orientation progressive vers l’informatique et l’administration des infrastructures.</p>
+<div class="timeline"><div class="card"><div class="year">2022 — 2023</div><h3>Baccalauréat général</h3><p>Mathématiques et SES · Libreville</p></div><div class="card"><div class="year">2023 — 2024</div><h3>Bachelor informatique</h3><p>Ynov Casablanca</p></div><div class="card"><div class="year">2024 — 2025</div><h3>Licence Lettres modernes</h3><p>Université Gustave Eiffel</p></div><div class="card"><div class="year">2025 — 2026</div><h3>BTS SIO · SISR</h3><p>Institut F2I · Vincennes</p></div></div>
+<div class="callout">Transition : « Cette formation m’a permis de confronter les connaissances acquises en cours à des situations professionnelles concrètes. C’est ce que j’ai découvert pendant mon stage. »</div>
+</section>
+<section class="slide">
+<div class="kicker">03 · Expérience professionnelle</div><h2>Découvrir les besoins <span class="accent">d’une organisation.</span></h2><p class="lead">Stage de première année chez Smile by E&M Conciergerie SARL, à Libreville, au sein du service informatique et digitalisation.</p>
+<div class="grid"><div class="card"><span class="num">01 · PARC</span><h3>Inventaire du matériel</h3><p>Recenser et suivre les postes, écrans, imprimantes et équipements réseau.</p></div><div class="card"><span class="num">02 · SUPPORT</span><h3>Assistance utilisateurs</h3><p>Traiter les demandes courantes et documenter les interventions.</p></div><div class="card"><span class="num">03 · RÉSEAU</span><h3>Sécurisation et documentation</h3><p>Recenser les équipements, renforcer les accès et documenter le réseau local.</p></div><div class="card"><span class="num">04 · DOCUMENTS</span><h3>Numérisation</h3><p>Organiser les documents numérisés dans des dossiers partagés et prévoir leur sauvegarde.</p></div></div>
+<div class="callout">Transition : « Ces missions m’ont donné un aperçu des besoins informatiques d’une structure. Je vais maintenant présenter plusieurs situations qui illustrent les compétences travaillées pendant ma formation. »</div>
+</section>
+<section class="slide">
+<div class="kicker">04 · Situations professionnelles E5</div><h2>Des situations, une <span class="accent">démarche technique.</span></h2><p class="lead">Pour chaque situation : besoin, objectif, actions réalisées, résultat et vérification. Je distingue clairement les travaux de stage, les TP en classe et les exercices réalisés dans mon environnement personnel.</p>
+<div class="card" style="margin-top:24px">
+<div class="situation"><b>01</b><div><h3>Gestion de parc informatique — GLPI</h3><p>Installation et configuration de GLPI 11.0.4 sur Debian 13. Situation issue de l’environnement personnel ; lien avec la mission d’inventaire du stage à expliquer sans confondre les deux contextes.</p></div></div>
+<div class="situation"><b>02</b><div><h3>Gestion des identités — OpenLDAP</h3><p>Mise en place d’un annuaire LDAPS et synchronisation de comptes vers GLPI. Reproduction personnelle d’un atelier étudié en formation.</p></div></div>
+<div class="situation"><b>03</b><div><h3>Numérisation et organisation des documents</h3><p>Mission réellement effectuée pendant le stage chez Smile by E&M.</p></div></div>
+<div class="situation"><b>04</b><div><h3>Infrastructure réseau — VLAN / Proxmox</h3><p>Travaux pratiques en classe sur l’environnement Proxmox de l’école ; présenter précisément les actions effectuées et les limites de ses droits.</p></div></div>
+<div class="situation"><b>05</b><div><h3>Cybersécurité et journalisation</h3><p>Travaux pratiques de cybersécurité en classe et lien avec la mission de sécurisation du réseau pendant le stage, en distinguant les réalisations.</p></div></div>
+</div>
+<div class="callout">Transition : « Ces situations mobilisent plusieurs compétences du référentiel. Je vais les regrouper par grands domaines pour montrer ce que je sais mettre en œuvre. »</div>
+<p class="note">Conseil : ne déroule pas les cinq fiches en détail. Choisis une ou deux situations à approfondir selon le temps et les questions du jury.</p>
+</section>
+<section class="slide">
+<div class="kicker">05 · Compétences</div><h2>Trois axes pour <span class="accent">administrer et protéger.</span></h2>
+<div class="grid three"><div class="card"><span class="num">SYSTÈMES</span><h3>Administration & virtualisation</h3><p>Debian, Windows Server, Proxmox, GLPI, OpenLDAP.</p></div><div class="card"><span class="num">RÉSEAUX</span><h3>Infrastructure</h3><p>TCP/IP, VLAN, vSwitch et administration réseau.</p></div><div class="card"><span class="num">SÉCURITÉ</span><h3>Support & cybersécurité</h3><p>Gestion des incidents, journalisation, analyse des risques et RGPD.</p></div></div>
+<div class="callout">Transition : « J’ai également complété les apprentissages de la formation par des parcours de sensibilisation et de certification en cybersécurité. »</div>
+</section>
+<section class="slide">
+<div class="kicker">06 · Certifications</div><h2>Continuer à apprendre <span class="accent">et valider ses acquis.</span></h2>
+<div class="grid"><div class="card"><span class="num">CISCO NETWORKING ACADEMY</span><h3>Introduction à la cybersécurité</h3><p>Formation achevée le 3 février 2026.</p></div><div class="card"><span class="num">ANSSI · SECNUMACADÉMIE</span><h3>Attestation de suivi — 4 modules</h3><p>Panorama SSI, authentification, Internet et poste de travail.</p><div><span class="pill">82 %</span><span class="pill">84 %</span><span class="pill">86 %</span><span class="pill">86 %</span></div></div></div>
+<div class="callout">Transition : « En parallèle de ma formation, je garde une démarche de création et je développe quelques projets personnels qui me permettent d’explorer d’autres aspects de l’informatique. »</div>
+</section>
+<section class="slide">
+<div class="kicker">07 · Projets & conclusion</div><h2>Créer, expérimenter, <span class="accent">progresser.</span></h2>
+<div class="grid"><div class="card"><h3>Skatta</h3><p>Plateforme de mise en relation.</p></div><div class="card"><h3>ISS Tracker</h3><p>Suivi de la Station spatiale internationale.</p></div><div class="card"><h3>Stacks-Bot</h3><p>Projet d’assistant conversationnel.</p></div><div class="card"><h3>Portfolio</h3><p>Conception et développement de ce support.</p></div></div>
+<p class="quote" style="margin-top:28px">« Pour conclure, ce portfolio retrace mon évolution et les compétences développées au cours de ma formation. Je souhaite continuer à progresser dans l’administration des infrastructures, les réseaux et la cybersécurité. Je vous remercie pour votre attention. »</p>
+<div class="actions"><a href="./index.html">Revenir au portfolio complet ↗</a><a href="https://www.linkedin.com/in/randy-boulingui-1049882a4" target="_blank" rel="noopener">LinkedIn ↗</a></div>
+<p class="hint">Utilise les flèches ← → du clavier ou les boutons ci-dessous. La touche Échap ne quitte pas la présentation.</p>
+</section>
+</main>
+</div>
+<nav class="controls" aria-label="Navigation de présentation"><button id="prev" type="button" disabled>← Précédent</button><span class="count" id="count">1 / 7</span><button class="primary" id="next" type="button">Suivant →</button></nav>
+<script>
+(function(){
+const slides=[...document.querySelectorAll('.slide')],bar=document.getElementById('bar'),count=document.getElementById('count'),label=document.getElementById('sectionLabel'),prev=document.getElementById('prev'),next=document.getElementById('next');
+const names=['Introduction','Parcours','Expérience','Situations E5','Compétences','Certifications','Projets & conclusion'];let index=0;
+function show(n){index=Math.max(0,Math.min(slides.length-1,n));slides.forEach((s,i)=>s.classList.toggle('active',i===index));bar.style.width=((index+1)/slides.length*100)+'%';count.textContent=(index+1)+' / '+slides.length;label.textContent=String(index+1).padStart(2,'0')+' · '+names[index];prev.disabled=index===0;next.textContent=index===slides.length-1?'Terminé ✓':'Suivant →';window.scrollTo({top:0,behavior:'smooth'});}
+prev.addEventListener('click',()=>show(index-1));next.addEventListener('click',()=>show(index===slides.length-1?0:index+1));document.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='PageDown'){e.preventDefault();if(index<slides.length-1)show(index+1)}if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();show(index-1)}});
+})();
+</script>
+</body>
+</html>
