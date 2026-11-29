@@ -488,42 +488,10 @@ footer{border-top:1px solid var(--line);padding:22px 20px 28px;text-align:center
 <!-- ============ 6 · SITUATIONS E5 ============ -->
 <section class="page" id="e5" aria-labelledby="t-e5">
   <p class="eyebrow">05 / Situations E5</p>
-  <h2 id="t-e5">Cinq <span class="accent">situations</span> documentées.</h2>
-  <p class="lead">Contexte, objectifs, démarche, résultats et preuves — à partir du travail réel : stage, laboratoire personnel et ateliers en classe.</p>
+  <h2 id="t-e5">Trois <span class="accent">situations</span> documentées.</h2>
+  <p class="lead">Contexte, objectifs, démarche, résultats et preuves — à partir du stage et des ateliers réalisés en classe.</p>
 
-  <article class="sit">
-    <div class="sit-head">
-      <span class="sit-num">01</span>
-      <div><h3>Gestion de parc informatique — GLPI</h3><p>Debian 13 · GLPI 11.0.4 · base db25_glpi (442 tables) · laboratoire personnel</p></div>
-    </div>
-    <p class="sit-origin"><strong>Origine :</strong> laboratoire personnel (VM Debian 13, accès Tailscale et SSH par clé). Compétence mobilisée aussi pendant le stage Smile by E&amp;M (mission 01 — inventaire du parc), documenté dans le rapport de stage.</p>
-    <div class="sit-body">
-      <div class="sit-part"><h4>1 · Contexte</h4><p>Mise en service de GLPI 11.0.4 sur la VM Debian 13 du laboratoire personnel, avant la mise en place de l’annuaire LDAP. La VM est accessible via Tailscale et en SSH par clé.</p></div>
-      <div class="sit-part"><h4>2 · Objectif</h4><p>Disposer d’un GLPI fonctionnel et sécurisé : base dédiée, compte technique, installation en console, suppression du fichier d’installation.</p></div>
-      <div class="sit-part"><h4>3 · Environnement technique</h4><p>Debian 13 (trixie) · GLPI 11.0.4 · Apache · MariaDB · PHP 8.4 · base <strong>db25_glpi (442 tables)</strong> · compte glpi_adm.</p></div>
-      <div class="sit-part"><h4>4 · Travail réalisé</h4><p>Vérification Apache / MariaDB / PHP 8.4, ajout de 2 extensions PHP, création de la base db25_glpi et de l’utilisateur glpi_adm, installation en console, suppression du fichier d’installation.</p></div>
-      <div class="sit-part"><h4>5 · Résultats et vérifications</h4><p>GLPI accessible en localhost et via Tailscale. Difficulté résolue : base existante mais vide, utilisateur sans mot de passe utilisable — résolu sans réinstaller la VM.</p></div>
-      <div class="sit-part"><h4>6 · Compétences mobilisées</h4><p>Bloc 1 (U5) — Support et mise à disposition de services informatiques : <strong>B1.1</strong> Gérer le patrimoine informatique ; <strong>B1.2</strong> Répondre aux incidents et aux demandes d’assistance et d’évolution.</p></div>
-      <div class="sit-part"><h4>7 · Preuves disponibles</h4><p>Base db25_glpi (442 tables) ; GLPI accessible en localhost et via Tailscale. Preuve : capture de l’interface GLPI (tableau de bord et parc informatique).</p></div>
-    </div>
-  </article>
 
-  <article class="sit">
-    <div class="sit-head">
-      <span class="sit-num">02</span>
-      <div><h3>Gestion des identités — OpenLDAP</h3><p>OpenLDAP · LDAPS sur le port 636 · synchronisation GLPI</p></div>
-    </div>
-    <p class="sit-origin"><strong>Origine :</strong> laboratoire personnel — reproduction du Lab 1 de l’école (domaine ief2i.lan), sans accès au Proxmox de l’école.</p>
-    <div class="sit-body">
-      <div class="sit-part"><h4>1 · Contexte</h4><p>Reproduction du Lab 1 de l’école (domaine ief2i.lan) sur la VM personnelle, sans accès au Proxmox de l’école.</p></div>
-      <div class="sit-part"><h4>2 · Objectif</h4><p>Centraliser les identités : un annuaire OpenLDAP, un compte de service, et la synchronisation des utilisateurs vers GLPI.</p></div>
-      <div class="sit-part"><h4>3 · Environnement technique</h4><p>OpenLDAP · base dc=ief2i,dc=lan · <strong>LDAPS port 636</strong> (certificat auto-signé) · compte cn=glpisync,ou=synch,dc=ief2i,dc=lan · OU glpi-users · annuaire GLPI « Annuaire LDAP IEF2I (maison) ».</p></div>
-      <div class="sit-part"><h4>4 · Travail réalisé</h4><p>Création des OU synch et glpi-users, du compte glpisync et des utilisateurs user1 / user2 ; activation LDAPS ; déclaration de l’annuaire dans GLPI ; import puis test de synchronisation.</p></div>
-      <div class="sit-part"><h4>5 · Résultats et vérifications</h4><p>Import de user1 et user2 ; test : téléphone de user1 modifié dans l’annuaire (0100000001 → 0600000001), puis resynchronisation — la fiche GLPI affiche la nouvelle valeur. Difficultés résolues : SAN du certificat, entryuuid en minuscules, préfixe ldaps://.</p></div>
-      <div class="sit-part"><h4>6 · Compétences mobilisées</h4><p>Bloc 1 (U5) — Support et mise à disposition de services informatiques : <strong>B1.1</strong> Gérer le patrimoine informatique ; <strong>B1.5</strong> Mettre à disposition des utilisateurs un service informatique.</p></div>
-      <div class="sit-part"><h4>7 · Preuves disponibles</h4><p>Utilisateurs user1 / user2 importés ; synchronisation validée par le test du téléphone. Preuve : capture d’une requête ldapsearch et de la fiche GLPI de user1.</p></div>
-    </div>
-  </article>
 
   <article class="sit">
     <div class="sit-head">
